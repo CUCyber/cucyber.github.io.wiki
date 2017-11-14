@@ -1,1 +1,1 @@
-Welcome to the cucyber.github.io wiki!
+Welcome to the CU Cyber Wiki!
