@@ -1,0 +1,1 @@
+Linux Distributions (often called "distros" for short) are flavors of operating systems based on the Linux kernel.
